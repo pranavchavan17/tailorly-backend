@@ -1,3 +1,4 @@
+
 package com.tailorly.tailorly_backend.config;
 
 import lombok.Getter;
@@ -8,8 +9,10 @@ import org.springframework.stereotype.Component;
 @Getter
 @Setter
 @Component
-@ConfigurationProperties(prefix = "openai")
-public class OpenAiProperties {
+@ConfigurationProperties(prefix = "gemini")
+public class GeminiProperties {
 
     private String apiKey;
+
+    private String model = "gemini-2.5-flash";
 }

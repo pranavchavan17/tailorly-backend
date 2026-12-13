@@ -15,9 +15,9 @@ cloudinary:
   api-key: ${CLOUDINARY_API_KEY}
   api-secret: ${CLOUDINARY_API_SECRET}
 
-openai:
-  api-key: ${OPENAI_API_KEY}
-
+gemini:
+  api-key: ${GEMINI_API_KEY}
+  model: gemini-3.8-flash
 razorpay:
   key-id: ${RAZORPAY_KEY_ID}
   key-secret: ${RAZORPAY_KEY_SECRET}

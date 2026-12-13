@@ -131,12 +131,6 @@
 		</dependency>
 
 		<dependency>
-			<groupId>com.openai</groupId>
-			<artifactId>openai-java</artifactId>
-			<version>4.37.0</version>
-		</dependency>
-
-		<dependency>
 			<groupId>com.razorpay</groupId>
 			<artifactId>razorpay-java</artifactId>
 			<version>1.4.9</version>
